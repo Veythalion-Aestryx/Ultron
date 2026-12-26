@@ -1,0 +1,6 @@
+-r requirements.txt
+pyinstaller>=6.15,<7
+pyobjc-framework-Cocoa>=10
+pyobjc-framework-WebKit>=10
+
+pyobjc-framework-Quartz>=10
